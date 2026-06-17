@@ -1,0 +1,1462 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خدمات پس از فروش عمویی | تعمیرات تخصصی لوازم خانگی در رشت</title>
+  <meta name="description" content="خدمات پس از فروش عمویی در رشت؛ تعمیرات تخصصی، سرویس، نگهداری و پشتیبانی انواع لوازم خانگی با ثبت سریع درخواست." />
+  <meta name="theme-color" content="#0f172a" />
+  <style>
+    :root {
+      --bg: #07111f;
+      --bg-2: #0f172a;
+      --surface: rgba(255, 255, 255, 0.08);
+      --surface-strong: rgba(255, 255, 255, 0.14);
+      --card: rgba(15, 23, 42, 0.75);
+      --text: #e5eefc;
+      --muted: #a9bad4;
+      --primary: #22c55e;
+      --primary-2: #16a34a;
+      --accent: #38bdf8;
+      --warning: #f59e0b;
+      --border: rgba(255, 255, 255, 0.12);
+      --shadow: 0 20px 45px rgba(2, 8, 23, 0.45);
+      --radius: 22px;
+      --radius-sm: 16px;
+      --container: 1200px;
+      --header-height: 82px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(56, 189, 248, 0.18), transparent 28%),
+        radial-gradient(circle at bottom left, rgba(34, 197, 94, 0.16), transparent 24%),
+        linear-gradient(180deg, #081120 0%, #0b1324 100%);
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 96px 0;
+      position: relative;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 2.5vw, 2.8rem);
+      margin: 0 0 14px;
+      line-height: 1.3;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto 0 0;
+      font-size: 1rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.12);
+      color: #b9ffd0;
+      border: 1px solid rgba(34, 197, 94, 0.22);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+
+    .header {
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      z-index: 1000;
+      transition: 0.3s ease;
+      background: transparent;
+    }
+
+    .header.scrolled {
+      background: rgba(7, 17, 31, 0.82);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav {
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background:
+        linear-gradient(135deg, rgba(56, 189, 248, 0.95), rgba(34, 197, 94, 0.95));
+      display: grid;
+      place-items: center;
+      color: #04111d;
+      font-weight: 900;
+      font-size: 1.2rem;
+      box-shadow: 0 10px 24px rgba(56, 189, 248, 0.25);
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .brand-subtitle {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .menu {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .menu a {
+      padding: 11px 14px;
+      border-radius: 12px;
+      color: var(--muted);
+      transition: 0.25s ease;
+      font-size: 0.95rem;
+    }
+
+    .menu a:hover,
+    .menu a.active {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      cursor: pointer;
+      font-size: 1.2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 0;
+      cursor: pointer;
+      border-radius: 14px;
+      padding: 14px 22px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      transition: 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
+      color: #04110a;
+      box-shadow: 0 14px 26px rgba(34, 197, 94, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 30px rgba(34, 197, 94, 0.35);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .hero {
+      padding: calc(var(--header-height) + 48px) 0 90px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 5vw, 4.4rem);
+      line-height: 1.2;
+      margin: 0 0 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title .highlight {
+      background: linear-gradient(135deg, #38bdf8, #22c55e);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 1.06rem;
+      max-width: 680px;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .point-card,
+    .glass-card,
+    .service-card,
+    .feature-card,
+    .contact-card,
+    .testimonial-card,
+    .process-card,
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+    }
+
+    .point-card {
+      padding: 18px;
+    }
+
+    .point-card strong {
+      display: block;
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .point-card span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .glass-card {
+      padding: 26px;
+    }
+
+    .hero-panel {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      inset: -20% auto auto -20%;
+      width: 180px;
+      height: 180px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.38), transparent 65%);
+      pointer-events: none;
+    }
+
+    .panel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(34, 197, 94, 0.12);
+      color: #baf7c6;
+      border: 1px solid rgba(34, 197, 94, 0.22);
+      padding: 9px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 12px #22c55e;
+    }
+
+    .panel-box {
+      display: grid;
+      gap: 14px;
+    }
+
+    .panel-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .panel-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    .panel-item span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .floating-card {
+      position: absolute;
+      left: -18px;
+      bottom: -22px;
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(34, 197, 94, 0.16));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: var(--shadow);
+      max-width: 240px;
+    }
+
+    .floating-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.35rem;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 34px;
+      flex-wrap: wrap;
+    }
+
+    .services-grid,
+    .features-grid,
+    .testimonials-grid,
+    .process-grid,
+    .stats-grid,
+    .contact-grid,
+    .footer-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .services-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .service-card {
+      padding: 24px;
+      transition: 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover,
+    .feature-card:hover,
+    .testimonial-card:hover,
+    .process-card:hover,
+    .contact-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(56, 189, 248, 0.24);
+    }
+
+    .service-icon,
+    .feature-icon,
+    .process-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      font-size: 1.3rem;
+      color: #fff;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(34, 197, 94, 0.22));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .service-card h3,
+    .feature-card h3,
+    .testimonial-card h3,
+    .process-card h3,
+    .contact-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.16rem;
+    }
+
+    .service-card p,
+    .feature-card p,
+    .testimonial-card p,
+    .process-card p,
+    .contact-card p,
+    .footer-note,
+    .meta-text {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.96rem;
+    }
+
+    .feature-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .feature-card {
+      padding: 24px;
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .feature-list-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+    }
+
+    .feature-list-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .tick {
+      min-width: 28px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(34, 197, 94, 0.14);
+      color: #aef4c0;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .stats-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .stat-card {
+      padding: 26px 18px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      line-height: 1;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .process-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .process-card {
+      padding: 24px;
+      position: relative;
+    }
+
+    .process-step {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(56, 189, 248, 0.15);
+      color: #b9eafe;
+      font-weight: 800;
+      border: 1px solid rgba(56, 189, 248, 0.15);
+    }
+
+    .testimonials-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .testimonial-card {
+      padding: 24px;
+    }
+
+    .stars {
+      color: #fbbf24;
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+      font-size: 1rem;
+    }
+
+    .client {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.24), rgba(34, 197, 94, 0.24));
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .client small {
+      display: block;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .contact-grid {
+      grid-template-columns: 0.9fr 1.1fr;
+    }
+
+    .contact-card {
+      padding: 26px;
+    }
+
+    .contact-meta {
+      display: grid;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .meta-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .meta-icon {
+      min-width: 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: rgba(56, 189, 248, 0.14);
+      color: #c5efff;
+      font-size: 1.1rem;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    label {
+      color: #dbe7f9;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #fff;
+      padding: 15px 16px;
+      border-radius: 14px;
+      outline: none;
+      font: inherit;
+      transition: 0.2s ease;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #8ea3c3;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: rgba(56, 189, 248, 0.55);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.12);
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 4px 0 0;
+    }
+
+    .footer {
+      padding: 34px 0 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(3, 8, 20, 0.35);
+    }
+
+    .footer-grid {
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      padding: 8px 10px;
+      border-radius: 10px;
+      transition: 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .toast {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      z-index: 1200;
+      background: rgba(15, 23, 42, 0.94);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+      transform: translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: 0.3s ease;
+      max-width: 320px;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .bg-line {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(circle at center, black 35%, transparent 82%);
+      opacity: 0.24;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-grid,
+      .feature-wrap,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-links {
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 840px) {
+      .menu-toggle {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      .menu {
+        position: absolute;
+        top: calc(100% + 10px);
+        right: 16px;
+        left: 16px;
+        background: rgba(7, 17, 31, 0.96);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 22px;
+        padding: 14px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: var(--shadow);
+      }
+
+      .menu.open {
+        display: flex;
+      }
+
+      .nav-actions .btn {
+        display: none;
+      }
+
+      .hero-points,
+      .services-grid,
+      .testimonials-grid,
+      .stats-grid,
+      .process-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-card {
+        position: static;
+        margin-top: 16px;
+        max-width: none;
+      }
+
+      .hero {
+        padding-bottom: 64px;
+      }
+
+      .section {
+        padding: 74px 0;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        width: min(var(--container), calc(100% - 20px));
+      }
+
+      .hero-title {
+        font-size: 2rem;
+      }
+
+      .glass-card,
+      .service-card,
+      .feature-card,
+      .contact-card,
+      .testimonial-card,
+      .process-card,
+      .point-card,
+      .stat-card {
+        border-radius: 18px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="خدمات پس از فروش عمویی">
+        <div class="brand-mark">ع</div>
+        <div class="brand-text">
+          <p class="brand-title">خدمات پس از فروش عمویی</p>
+          <p class="brand-subtitle">تعمیرات و نگهداری تخصصی لوازم خانگی در رشت</p>
+        </div>
+      </a>
+
+      <nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+        <div class="menu" id="menu">
+          <a href="#home" class="nav-link active">خانه</a>
+          <a href="#services" class="nav-link">خدمات</a>
+          <a href="#features" class="nav-link">مزیت‌ها</a>
+          <a href="#process" class="nav-link">مراحل کار</a>
+          <a href="#testimonials" class="nav-link">نظرات مشتریان</a>
+          <a href="#contact" class="nav-link">تماس با ما</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="#contact">ثبت درخواست</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="bg-line"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">پشتیبانی تخصصی لوازم خانگی در شهر رشت</div>
+          <h1 class="hero-title">
+            خدمات پس از فروش <span class="highlight">عمویی</span>
+            <br />
+            همراه مطمئن تعمیرات و سرویس لوازم خانگی
+          </h1>
+          <p class="hero-text">
+            اگر به دنبال یک وب‌سایت حرفه‌ای برای معرفی خدمات پس از فروش و تعمیرات تخصصی لوازم خانگی هستید،
+            این نسخه برای برند «خدمات پس از فروش عمویی» در رشت با طراحی مدرن، لوکس، سریع و کاملاً واکنش‌گرا آماده شده است.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">درخواست سرویس</a>
+            <a href="#services" class="btn btn-secondary">مشاهده خدمات</a>
+          </div>
+
+          <div class="hero-points">
+            <div class="point-card">
+              <strong>پاسخ‌گویی سریع</strong>
+              <span>ثبت درخواست و پیگیری منظم برای مشتریان در رشت</span>
+            </div>
+            <div class="point-card">
+              <strong>تعمیرات تخصصی</strong>
+              <span>رسیدگی حرفه‌ای به انواع لوازم خانگی با دقت بالا</span>
+            </div>
+            <div class="point-card">
+              <strong>اعتماد و کیفیت</strong>
+              <span>تمرکز بر رضایت مشتری و ارائه خدمات استاندارد</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="glass-card hero-panel">
+            <div class="panel-top">
+              <div>
+                <strong style="display:block; font-size:1.2rem;">مرکز خدمات عمویی</strong>
+                <span class="meta-text">تعمیرات و نگهداری تخصصی لوازم خانگی در رشت</span>
+              </div>
+              <div class="status-chip">
+                <span class="status-dot"></span>
+                فعال و آماده ثبت درخواست
+              </div>
+            </div>
+
+            <div class="panel-box">
+              <div class="panel-item">
+                <strong>ثبت درخواست آنلاین</strong>
+                <span>فرم حرفه‌ای برای دریافت درخواست مشتری و هماهنگی سریع</span>
+              </div>
+              <div class="panel-item">
+                <strong>ارائه خدمات متنوع</strong>
+                <span>پشتیبانی، عیب‌یابی، سرویس دوره‌ای و تعمیرات تخصصی</span>
+              </div>
+              <div class="panel-item">
+                <strong>طراحی ویژه برند شما</strong>
+                <span>رنگ‌بندی مدرن، تجربه کاربری روان و نمایش حرفه‌ای خدمات</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-card">
+            <strong>۲۴/۷</strong>
+            <span class="meta-text">آماده برای ثبت درخواست و پاسخ‌گویی بهتر به مشتریان</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <div class="badge">خدمات اصلی مجموعه</div>
+            <h2 class="section-title">مجموعه‌ای کامل برای خدمات پس از فروش و تعمیرات</h2>
+            <p class="section-subtitle">
+              این بخش برای نمایش حرفه‌ای خدمات اصلی «خدمات پس از فروش عمویی» طراحی شده تا مخاطب خیلی سریع
+              نوع خدمات، تخصص و مزیت رقابتی مجموعه را درک کند.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">🛠</div>
+            <h3>تعمیرات تخصصی لوازم خانگی</h3>
+            <p>ارائه خدمات عیب‌یابی و تعمیرات تخصصی برای انواع لوازم خانگی با تمرکز بر کیفیت، دقت و سرعت.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">⚙</div>
+            <h3>سرویس و نگهداری دوره‌ای</h3>
+            <p>کاهش استهلاک دستگاه‌ها و افزایش عمر مفید آن‌ها با برنامه‌ریزی منظم برای سرویس و نگهداری.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">📦</div>
+            <h3>خدمات پس از فروش</h3>
+            <p>پیگیری درخواست‌ها، پشتیبانی مشتریان و ایجاد تجربه‌ای مطمئن و حرفه‌ای برای مراجعه‌کنندگان.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">🏠</div>
+            <h3>پشتیبانی در محل</h3>
+            <p>امکان رسیدگی سریع‌تر برای مشتریان شهر رشت با ساختار معرفی خدمات حضوری و ثبت درخواست.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">📋</div>
+            <h3>ثبت و مدیریت درخواست</h3>
+            <p>فرم حرفه‌ای برای ثبت اطلاعات مشتری، نوع دستگاه و توضیحات مشکل جهت پیگیری بهتر.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">⭐</div>
+            <h3>تمرکز بر رضایت مشتری</h3>
+            <p>نمایش نظرات، اعتمادسازی و ایجاد هویت برند قوی برای افزایش اعتبار مجموعه در فضای آنلاین.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container feature-wrap">
+        <div class="feature-card reveal">
+          <div class="badge">چرا این طراحی حرفه‌ای است؟</div>
+          <h2 class="section-title">سایتی مدرن، سریع و مناسب برند خدماتی</h2>
+          <p class="section-subtitle">
+            این نسخه به‌صورت اختصاصی برای کسب‌وکار خدمات پس از فروش طراحی شده تا حس اعتماد، کیفیت و حرفه‌ای بودن را منتقل کند.
+          </p>
+
+          <div class="feature-list" style="margin-top: 22px;">
+            <div class="feature-list-item">
+              <div class="tick">✓</div>
+              <div>
+                <strong>طراحی کاملاً واکنش‌گرا</strong>
+                <p class="meta-text">نمایش عالی در موبایل، تبلت و دسکتاپ بدون نیاز به فایل جداگانه.</p>
+              </div>
+            </div>
+            <div class="feature-list-item">
+              <div class="tick">✓</div>
+              <div>
+                <strong>همه‌چیز در یک فایل</strong>
+                <p class="meta-text">تمام `HTML`، `CSS` و `JavaScript` در یک فایل `index.html` قرار گرفته است.</p>
+              </div>
+            </div>
+            <div class="feature-list-item">
+              <div class="tick">✓</div>
+              <div>
+                <strong>مناسب زبان فارسی و راست‌چین</strong>
+                <p class="meta-text">ساختار بهینه با `lang="fa"` و `dir="rtl"` برای تجربه کاربری بهتر.</p>
+              </div>
+            </div>
+            <div class="feature-list-item">
+              <div class="tick">✓</div>
+              <div>
+                <strong>قابل توسعه برای نسخه‌های بعدی</strong>
+                <p class="meta-text">به‌راحتی می‌توانید شماره تماس، آدرس، فرم واتساپ، گالری و خدمات بیشتر اضافه کنید.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">🎯</div>
+            <h3>هویت برند قوی</h3>
+            <p>نام «خدمات پس از فروش عمویی» و موقعیت «رشت» به‌صورت واضح در هدر، قهرمان صفحه و بخش تماس نمایش داده شده‌اند.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">⚡</div>
+            <h3>تجربه کاربری روان</h3>
+            <p>اسکرول نرم، منوی موبایل، انیمیشن‌های سبک و بخش‌های هدفمند باعث جذابیت و ماندگاری بیشتر کاربر می‌شود.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">🔒</div>
+            <h3>اعتمادسازی حرفه‌ای</h3>
+            <p>بخش آمار، مزیت‌ها، نظرات مشتریان و مراحل دریافت خدمات برای افزایش اعتبار و نرخ تبدیل طراحی شده‌اند.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">📈</div>
+            <h3>مناسب معرفی و جذب مشتری</h3>
+            <p>این ساختار برای معرفی خدمات، افزایش تماس‌ها و تبدیل بازدیدکننده به مشتری بسیار مناسب است.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stats">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="badge">اعتماد در یک نگاه</div>
+            <h2 class="section-title">نمایش حرفه‌ای آمار و اعتبار مجموعه</h2>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="12">0</div>
+            <div class="stat-label">سال تمرکز بر خدمات تخصصی</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="1500">0</div>
+            <div class="stat-label">درخواست ثبت‌شده</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="98">0</div>
+            <div class="stat-label">درصد رضایت مشتریان</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="24">0</div>
+            <div class="stat-label">پاسخ‌گویی و پیگیری مستمر</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="badge">روند همکاری</div>
+            <h2 class="section-title">مراحل دریافت خدمات در خدمات پس از فروش عمویی</h2>
+            <p class="section-subtitle">یک فرآیند ساده، روشن و کاربردی برای ثبت درخواست، بررسی و هماهنگی خدمات.</p>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <span class="process-step">1</span>
+            <div class="process-icon">📝</div>
+            <h3>ثبت درخواست</h3>
+            <p>مشتری از طریق فرم سایت اطلاعات خود، نوع دستگاه و شرح مشکل را ثبت می‌کند.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span class="process-step">2</span>
+            <div class="process-icon">📞</div>
+            <h3>تماس و هماهنگی</h3>
+            <p>اطلاعات بررسی می‌شود و برای هماهنگی بهتر با مشتری تماس گرفته خواهد شد.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span class="process-step">3</span>
+            <div class="process-icon">🔍</div>
+            <h3>بررسی و عیب‌یابی</h3>
+            <p>مشکل دستگاه به‌صورت تخصصی بررسی شده و مسیر مناسب برای رسیدگی مشخص می‌شود.</p>
+          </article>
+
+          <article class="process-card reveal">
+            <span class="process-step">4</span>
+            <div class="process-icon">✅</div>
+            <h3>ارائه خدمات</h3>
+            <p>پس از هماهنگی، خدمات مربوط به تعمیر، سرویس یا پشتیبانی با کیفیت مناسب انجام می‌شود.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="badge">نظر مشتریان</div>
+            <h2 class="section-title">نمونه بازخوردهایی که اعتماد می‌سازند</h2>
+            <p class="section-subtitle">این بخش برای افزایش اعتبار سایت و ایجاد حس اطمینان در مراجعه‌کنندگان طراحی شده است.</p>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>پاسخ‌گویی عالی</h3>
+            <p>روند ثبت درخواست خیلی راحت بود و از همان ابتدا حس حرفه‌ای بودن مجموعه کاملاً مشخص بود.</p>
+            <div class="client">
+              <div class="avatar">م</div>
+              <div>
+                <strong>مشتری از رشت</strong>
+                <small>درخواست سرویس و پشتیبانی</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>ظاهر حرفه‌ای و قابل اعتماد</h3>
+            <p>این طراحی دقیقاً مناسب یک کسب‌وکار خدماتی است و باعث می‌شود مشتری سریع‌تر اعتماد کند.</p>
+            <div class="client">
+              <div class="avatar">ر</div>
+              <div>
+                <strong>کاربر وب‌سایت</strong>
+                <small>بازدیدکننده خدمات آنلاین</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <h3>ساختار خیلی کامل</h3>
+            <p>بخش خدمات، فرم تماس، مراحل کار و معرفی برند همگی یک تجربه یکپارچه و حرفه‌ای ساخته‌اند.</p>
+            <div class="client">
+              <div class="avatar">س</div>
+              <div>
+                <strong>مخاطب جدید</strong>
+                <small>جذب‌شده از طریق سایت</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <div class="badge">تماس با ما</div>
+          <h2 class="section-title">ثبت درخواست برای خدمات پس از فروش عمویی</h2>
+          <p class="section-subtitle">
+            این فرم برای دریافت درخواست مشتریان طراحی شده است. شما می‌توانید بعداً شماره تماس، آدرس دقیق،
+            واتساپ یا لوکیشن گوگل‌مپ را هم به آن اضافه کنید.
+          </p>
+
+          <div class="contact-meta">
+            <div class="meta-row">
+              <div class="meta-icon">📍</div>
+              <div>
+                <strong>موقعیت</strong>
+                <p class="meta-text">رشت، گیلان</p>
+              </div>
+            </div>
+
+            <div class="meta-row">
+              <div class="meta-icon">🕒</div>
+              <div>
+                <strong>ساعات پاسخ‌گویی</strong>
+                <p class="meta-text">همه‌روزه برای ثبت درخواست و هماهنگی خدمات</p>
+              </div>
+            </div>
+
+            <div class="meta-row">
+              <div class="meta-icon">🛠</div>
+              <div>
+                <strong>حوزه فعالیت</strong>
+                <p class="meta-text">خدمات پس از فروش، تعمیرات و نگهداری تخصصی لوازم خانگی</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <form class="contact-form" id="requestForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">نام و نام خانوادگی</label>
+                <input type="text" id="name" name="name" placeholder="مثلاً: محمد رضایی" required />
+              </div>
+
+              <div class="field">
+                <label for="phone">شماره تماس</label>
+                <input type="tel" id="phone" name="phone" placeholder="مثلاً: 0912..." required />
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="service">نوع خدمت</label>
+                <select id="service" name="service" required>
+                  <option value="">انتخاب کنید</option>
+                  <option>تعمیرات تخصصی</option>
+                  <option>سرویس و نگهداری</option>
+                  <option>خدمات پس از فروش</option>
+                  <option>درخواست بازدید</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="city">شهر</label>
+                <input type="text" id="city" name="city" value="رشت" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">شرح درخواست</label>
+              <textarea id="message" name="message" placeholder="نوع دستگاه، مشکل ایجادشده و توضیحات لازم را بنویسید..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">ارسال درخواست</button>
+            <p class="form-note">در این نسخه، فرم به‌صورت نمایشی طراحی شده و پیام موفقیت نمایش می‌دهد.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="display:block; margin-bottom:8px;">خدمات پس از فروش عمویی</strong>
+        <p class="footer-note">تعمیرات و نگهداری تخصصی لوازم خانگی در رشت</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">خانه</a>
+        <a href="#services">خدمات</a>
+        <a href="#features">مزیت‌ها</a>
+        <a href="#contact">تماس با ما</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">درخواست شما با موفقیت ثبت شد. به‌زودی با شما تماس گرفته می‌شود.</div>
+
+  <script>
+    const header = document.getElementById("header");
+    const menuToggle = document.getElementById("menuToggle");
+    const menu = document.getElementById("menu");
+    const navLinks = document.querySelectorAll(".nav-link");
+    const revealItems = document.querySelectorAll(".reveal");
+    const counters = document.querySelectorAll(".stat-number");
+    const form = document.getElementById("requestForm");
+    const toast = document.getElementById("toast");
+    let countersStarted = false;
+
+    function onScroll() {
+      header.classList.toggle("scrolled", window.scrollY > 12);
+      updateActiveLink();
+      startCountersIfVisible();
+    }
+
+    function updateActiveLink() {
+      const sections = document.querySelectorAll("main section[id]");
+      let currentId = "home";
+
+      sections.forEach((section) => {
+        const top = section.offsetTop - 130;
+        if (window.scrollY >= top) {
+          currentId = section.id;
+        }
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + currentId);
+      });
+    }
+
+    menuToggle.addEventListener("click", () => {
+      menu.classList.toggle("open");
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("open");
+      });
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    revealItems.forEach((item) => observer.observe(item));
+
+    function animateCounter(element, target) {
+      const duration = 1600;
+      const startTime = performance.now();
+
+      function step(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const value = Math.floor(eased * target);
+        element.textContent = target >= 100 ? value.toLocaleString("fa-IR") : value.toLocaleString("fa-IR");
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          element.textContent = target.toLocaleString("fa-IR");
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    function startCountersIfVisible() {
+      if (countersStarted) return;
+      const statsSection = document.getElementById("stats");
+      const rect = statsSection.getBoundingClientRect();
+
+      if (rect.top < window.innerHeight - 100) {
+        countersStarted = true;
+        counters.forEach((counter) => {
+          animateCounter(counter, Number(counter.dataset.target));
+        });
+      }
+    }
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(() => {
+        toast.classList.remove("show");
+      }, 3200);
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !phone || !service || !message) {
+        showToast("لطفاً همه فیلدهای ضروری را کامل کنید.");
+        return;
+      }
+
+      form.reset();
+      document.getElementById("city").value = "رشت";
+      showToast("درخواست شما با موفقیت ثبت شد. به‌زودی با شما تماس گرفته می‌شود.");
+    });
+
+    window.addEventListener("scroll", onScroll);
+    window.addEventListener("load", () => {
+      onScroll();
+      startCountersIfVisible();
+    });
+  </script>
+</body>
+</html>
